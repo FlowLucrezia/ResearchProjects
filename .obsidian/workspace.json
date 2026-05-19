@@ -24,6 +24,18 @@
             }
           },
           {
+            "id": "09a2b80acb47a10d",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.12.7"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.12.7"
+            }
+          },
+          {
             "id": "117aa52df8fcf41c",
             "type": "leaf",
             "pinned": true,
@@ -38,9 +50,22 @@
               "icon": "lucide-file",
               "title": "Team Personality Literature"
             }
+          },
+          {
+            "id": "de1b2743ffd61cf6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PROJECTS/Laterality/Laterality, Learning, & Hysteresis.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Laterality, Learning, & Hysteresis"
+            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -75,7 +100,7 @@
                 "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
-                "collapseAll": false,
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical"
               },
@@ -93,7 +118,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -198,6 +224,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -210,36 +237,36 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5693b281c7fb4a5d",
+  "active": "8609056abb84c4d6",
   "lastOpenFiles": [
-    "PROJECTS/FYP/TO READ (JAN-MAR).md",
-    "PROJECTS/FYP/Primary Relationships.md",
-    "PROJECTS/FYP/Physiological synchrony, entrainment, and coordination.md",
     "PROJECTS/Interpersonal_Personality/Team Personality Literature.md",
-    "PAPERS/ADD TAGS + SORT/Personality processes and intra-group dynamics in sport teams.md",
-    "PAPERS/ADD TAGS + SORT/Toward a dynamic multilevel theory of team personality.md",
-    "PAPERS/ADD TAGS + SORT/The emergence of personality_Dynamic foundations of individual variation.md",
-    "PAPERS/ADD TAGS + SORT/The interacting partner as the immediate environment_Personality, interpersonal dynamics, and bodily synchronization.md",
-    "PAPERS/ADD TAGS + SORT/Personality expression in body motion dynamics_An enactive, embodied, and complex systems perspective.md",
-    "PAPERS/ADD TAGS + SORT/A dynamic systems approach to personality_The Personality Dynamics (PersDyn) model.md",
-    "PAPERS/ADD TAGS + SORT/Finding order in the flow of personality_Dynamical systems techniques for measuring personality coherence and change.md",
-    "PROJECTS/Masters_Thesis/Citation Dump.md",
+    "PAPERS/Fractals/Fractal fluctuations in exploratory movements predict differences in dynamic touch capabilities between children with Attention-Deficit Hyperactivity Disorder and typical development.md",
+    "PAPERS/Fractals/Multifractal Dynamics in Executive Control When Adapting to Concurrent Motor Tasks.md",
+    "PAPERS/Fractals/Multifractal Dynamics in the Emergence of Cognitive Structure.md",
+    "PAPERS/Fractals/The scaling behavior of hand motions reveals self-organization during an executive function task.md",
+    "PAPERS/Theory_Methods/PAC/Mechanisms of embodiment.md",
+    "PAPERS/Theory_Methods/PAC/General ecological information supports engagement with affordances for ‘higher’ cognition.md",
+    "PAPERS/Theory_Methods/PAC/Neuroecology beyond the brain_learning in Echinodermata.md",
+    "PAPERS/Theory_Methods/PAC/On the nature and origins of cognition as a form of motivated activity.md",
+    "PAPERS/Theory_Methods/PAC/Productive pluralism_The coming of age of ecological psychology..md",
+    "PAPERS/Theory_Methods/PAC/Radical Embodied Cognitive Science.md",
+    "PAPERS/Theory_Methods/PAC/Self-organization, free energy minimization, and optimal grip on a field of affordances.md",
+    "PAPERS/Theory_Methods/PAC/Six views of embodied cognition.md",
+    "PAPERS/Theory_Methods/PAC/Sport, Aesthetic Experience, and Art as the Ideal Embodied Metaphor.md",
+    "PAPERS/Theory_Methods/PAC/The anticipating brain is not a scientist_the free-energy principle from an ecological-enactive perspective.md",
+    "PAPERS/Theory_Methods/PAC/The body of knowledge_On the role of the living body in grounding embodied cognition.md",
+    "PAPERS/Theory_Methods/PAC/The slow process_A hypothetical cognitive adaptation for distributed cognitive networks.md",
+    "PAPERS/Theory_Methods/PAC/Varieties of Pre-Reflective Self-Awareness_Foreground and Background Bodily Feelings in Emotion Experience.md",
+    "PAPERS/Theory_Methods/PAC/What Should A “Gibsonian Neuroscience” Look Like_Introduction to the Special Issue.md",
+    "PAPERS/Theory_Methods/PAC/Why Brains Are Not Computers, Why Behaviorism Is Not Satanism, and Why Dolphins Are Not Aquatic Apes.md",
+    "PAPERS/Theory_Methods/PAC/What’s Inside Your Head Once You’ve Figured Out What Your Head’s Inside Of.md",
+    "PAPERS/Theory_Methods/Life_and_Mind/An inclusive account of mind across spatiotemporal scales of cognition.md",
+    "PAPERS/Theory_Methods/Life_and_Mind/Assembly Theory Explains and Quantifies the Emergence of Selection and Evolution.md",
+    "PAPERS/Theory_Methods/Life_and_Mind/Autopoiesis with or without cognition_defining life at its edge.md",
+    "PAPERS/Theory_Methods/Life_and_Mind/Autopoiesis, biological autonomy and the process view of life.md",
+    "PAPERS/Theory_Methods/Life_and_Mind/Evolved computers with culture. Commentary_From computers to cultivation_reconceptualizing evolutionary psychology.md",
     "PROJECTS/Interpersonal_Personality",
-    "PROJECTS/Masters_Thesis/Contextual Background.md",
-    "PROJECTS/Masters_Thesis/Interaction Dominance & Fractality.md",
-    "PROJECTS/Masters_Thesis/Reading Strategies & Metacognition.md",
-    "PROJECTS/Masters_Thesis/Methodology.md",
-    "PROJECTS/Masters_Thesis/Reading Process Measures.md",
-    "PROJECTS/Anxiety/Self-Esteem, Anxiety, and Dyadic Problem-Solving in Adolescents with and without Autism Spectrum Disorder.md",
-    "PROJECTS/Anxiety/OG Proposal (CDD).md",
-    "PAPERS/Reading/Comprehension/Expectations on Hierarchical Scales of Discourse_Multifractality Predicts Both Short- and Long-Range Effects of Violating Gender Expectations in Text Reading.md",
-    "References/Booth+2018.md",
-    "PROJECTS/CAS/CAS Fundamentals Project.md",
-    "PROJECTS/Anxiety/Untitled.md",
     "PROJECTS/Anxiety",
-    "PAPERS/Social_Interaction/Charisma/Centrality and charisma_Comparing how leader networks and attributions affect team performance..md",
-    "PAPERS/Social_Interaction/Charisma/A meta-analytic review and future research agenda of charismatic leadership.md",
-    "PROJECTS/Rizz/Rizz List.md",
     "PROJECTS/Rizz",
     "PROJECTS/CAS/Netlogo.canvas",
     "PAPERS/Motor_Control/Handedness",
